@@ -1,0 +1,18 @@
+{
+  "name": "monshop-business",
+  "version": "1.0.0",
+  "description": "MON SHOP CO. LTD - Small Business Manager (Items, Stock In/Out, Sales, Reports, Dashboard)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite": "^4.2.1",
+    "sqlite3": "^5.1.6",
+    "cors": "^2.8.5",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
